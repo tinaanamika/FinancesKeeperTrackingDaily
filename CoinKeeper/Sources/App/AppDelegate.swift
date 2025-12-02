@@ -10,7 +10,7 @@ class AppDelegate: NSObject, UIApplicationDelegate {
         AppsFlyerLib.shared().appsFlyerDevKey = "7Ddu2ckTSrFRkqZ9GFW4dV"
         AppsFlyerLib.shared().appleAppID = "6755951101"
         AppsFlyerLib.shared().isDebug = false
-        AppsFlyerLib.shared().waitForATTUserAuthorization(timeoutInterval: 5)
+        AppsFlyerLib.shared().start()
         
         return true
     }
